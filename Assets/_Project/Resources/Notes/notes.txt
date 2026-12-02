@@ -1,0 +1,204 @@
+# =====================================================================
+#  HORROR HOUSE - ALL NOTES / FILES  (edit freely in any text editor)
+#
+#  JAM RULE: the 2026 Annual Jam allows AI help for CODE only.
+#  The texts below are short placeholders that describe what each note
+#  must tell the player. Rewrite every title and body in your own words
+#  before you publish, so all story writing in the game is yours.
+#
+#  Format:
+#    @id: unique_id        (used by the game, don't change after placing)
+#    @category: Story | Hint | Enemy | Risk | Map
+#    @title: shown in Files
+#    @font: hand           (optional: handwriting instead of typewriter)
+#    @map: ground|upper|attic|basement|grounds   (only for map pieces)
+#    ...body lines...
+#    @end
+# =====================================================================
+
+@id: diary_start
+@category: Story
+@title: Torn diary page
+@font: hand
+Someone TALL Thing walks in this house. If it sees you, it Charges at you to catch you. then you wake up again losing some of your sanity. you only get 5 nights. and its Pet not friendly at ALL. MAKE SURE TO USE INVENTORY AND ITEMS CAREFULLY..., HE CARRY SOME IMPORTANT KEYS TOO.
+@end
+
+@id: hint_fuses
+@category: Hint
+@title: Note about the fuses
+Power is Out. The Fuse Box is in the Basement storage Room. 3 Fuses are Missing: 1.Study, 2.Bathroom(i don't know which one), 3.Mud......m. It Starts Lift to master bedroom and The Gate Card Reader at main door.... All THE BEST BUD!!!!! 
+                                              - Shura on day 5
+@end
+
+@id: enemy_tall
+@category: Enemy
+@title: About the tall one
+@font: hand
+That Freak hear floors, Droped items and if he sees you. --YOU RUN AND HIDE-- Floor Holes Help a lot. In This house there a Weapon that HIT HIM HARD...AND HE CARRY WEAPON KEY AND AN IMPORTANT ITEM THAT HELP YOU ESCAPE. BUT HOW? 
+							- Shura (33) on day 1 
+@end
+
+@id: enemy_crawler
+@category: Enemy
+@title: About the thing below
+@font: hand
+IT lives in basement. THAT Mutant HEARS everything-- i say everything, So you be CAREFULL down there. try to keep low there. it lives in the darkness and protects lower sections. he protect something that might connect something in the ATTIC section so watchout for it.
+				- Danny (dead by now)...
+@end
+
+@id: risk_poker
+@category: Risk
+@title: The fireplace poker
+IT Knocks him Both down. BUT you must be very close and hit it with your full might OR Throw it at Them. it fills your hands full. and bends after few Hits. so use carefully. BUT SOMETHING REPAIR IT IN THE HOUSE ROOMS AND IT TAKES TIME..
+						- Shura on day 2
+@end
+
+@id: risk_days
+@category: Risk
+@title: Five nights
+@font: hand
+Getting caught costs a night. you Keep your Items. after 5 night, it's OVER. and you are the new PET in the house.	
+				- Danny on ....5...
+@end
+
+@id: risk_house
+@category: Risk
+@title: Loose boards and broken floors
+Creaky boards brings the Tall One. going LOW Helps, use floor holes, but too much noise bring the crawler. you can read notes and map in safe spots ONLY. and plan your next step.
+		- Danny
+@end
+
+@id: map_ground
+@category: Map
+@title: Map piece: ground floor
+@map: ground
+Ground floor
+@end
+
+@id: map_upper
+@category: Map
+@title: Map piece: upper floor
+@map: upper
+Upper floor
+@end
+
+@id: map_attic
+@category: Map
+@title: Map piece: attic
+@map: attic
+Attic
+@end
+
+@id: map_basement
+@category: Map
+@title: Map piece: basement
+@map: basement
+Basement
+@end
+
+@id: map_grounds
+@category: Map
+@title: Map piece: the grounds
+@map: grounds
+The grounds
+@end
+
+# ---- New notes (sleep, pills, watch-outs, true ending). PLACEHOLDERS: rewrite in your own words. ----
+
+@id: watch_out
+@category: Risk
+@title: Things to watch out for
+Heavy footsteps means he close by... something snores in basement too.. dead grandma used to give meat down there. then one day meat is out of stock, SO do grandma..to control it grandma used something maybe look out for it. be LOW down there.. he very angry and pray to shrine that connect something... maybe he's one of us too before that fate...only god knows-----
+					- SHURA ON day 4...
+@end
+
+@id: enemy_sleep
+@category: Enemy
+@title: He sleeps
+@font: hand
+The tall one acts just like human--- but ain't. he sleeps on his nap cycles, so take the ITEMS on his belt and walk out carefully. he hears and reacts fast. make sure to HIT HIM WITH THAT THING...SO YOU CAN TAKE THAT BOLT CUTTER and unlock that item IS HIDDEN IN THIS HOUSE. i tried but failed----
+		- Danny (23)
+@end
+
+@id: item_pills
+@category: Hint
+@title: Sleeping pills
+@font: hand
+ONLY TWO PILLS LEFT NOW - GRANDMA AND THAT CHILD ROOMS ONLY.
+put it in his food and he goes out cold for long period. use each one carefully.
+you got 2 chance only...
+			- grandma (66) of the house
+@end
+
+@id: true_ending
+@category: Story
+@title: WHAT THE HOUSE WANTS
+@font: hand
+The gate is not the only way out. my friend down below guard the shrine. like its life depends on it. that cellar, boiler valves and the attic relic means something. ill go have a look at that secret.
+							- Roman (10)
+@end
+
+# ---- True-ending hints (NEW). PLACEHOLDERS: rewrite them in your own words. ----
+
+@id: shrine_locks
+@category: Hint
+@title: Three locks in Shrine room
+@font: hand
+THERE A SHRINE IN DEEP WELL WATER AREA. ITS LOCKED HEAVY AND HAS A PLACE FOR RITUAL CUP. THAT CAN BE SEEN IN UPMOST SECTION OF THE HOUSE. THERE IS ONE WAY TO GET THAT CUP BY UNLOCKING THE ATTIC. AND MAKE SURE TOO DRAIN WATER FROM THE BOILER ROOM AREA. TO GET ACCESS.
+@end
+
+@id: well_winch
+@category: Hint
+@title: About the old well Key
+THE WELL HANDLE IS IN SOME STAIRS. AND BUCKET IN BASEMENT WITH THAT PET. SURE IT HAVE A WELL KEY WHEN BUCKET GOES DOWN THERE WITH HELP OF HANDLE.
+							- DANNY
+@end
+
+# ---- Ending texts (never collected, shown at the end). PLACEHOLDERS: write them yourself. ----
+
+@id: ending_escape
+@category: Ending
+@title: Escaped
+YOU GOT OUT OF HOUSE, BUT THE GOLD SHRINE IS STILL IN IT AND LIVES ON.
+@end
+
+@id: ending_true
+@category: Ending
+@title: The house is Free
+THAT THING BELOW IS QUIET NOW. AND THE HOUSE LETS YOU GO. FAMILY MEMEBERS THANKS YOU!
+	- Unknown......
+@end
+
+
+# ---- Main menu: the notes box on the right of "Choose a mode". ----
+# @title is the heading, the body is shown as written (blank lines = gaps).
+
+@id: menu_fivedays
+@category: Menu
+@title: 5 Days MODE
+1.  Escape through the gate door - or find the secret ending.
+
+2.  The floor has cracks: drop through them.
+
+3.  The enemies carry ITEMS. Knock them down to get them.
+
+4.  Carry 1 item in your POCKET and 1 in your HAND (1 swaps them).
+
+5.  Read the notes and examine the map pieces of the house.
+
+6.  The enemies have sleep cycles too.
+@end
+
+@id: menu_freedom
+@category: Menu
+@title: Freedom mode
+No enemies. Just you and the house. True Ending Locked
+
+1.  Solve the puzzles at your own pace.
+
+2.  What the enemies would carry lies on where he sleeps.
+
+3.  Both endings ITEMS Only can still be reached. 
+
+4.  Notes and map pieces work the same. EXPLORE!!!
+@end

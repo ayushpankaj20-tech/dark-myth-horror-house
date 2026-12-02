@@ -1,0 +1,33 @@
+# Unity
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+.vs/
+.vscode/
+.idea/
+*.apk
+*.unitypackage
+
+# Local test bridge (screenshots, logs)
+/HHBridge/
+
+# Mixamo raw files must not be redistributed in a public repo
+/Assets/_Project/ThirdParty/Mixamo/
+/Assets/_Project/ThirdParty/Mixamo.meta
+
+# making-of footage (large, not part of the game)
+/DevLog/
+
+# leftovers from the Web build
+/[Dd]ata/
