@@ -262,6 +262,10 @@ namespace HH
             return s;
         }
         public static string Find(string name) { var g = GameObject.Find(name); return g ? $"{name} at {g.transform.position}" : name + " not found"; }
+
+        // --- itch.io media helpers
+        public static void Clean(bool on) { HUD.Cinematic = on; }
+        public static void ChaserPose(float x, float y, float z, float yaw) { Chaser.Instance?.MenuPose(new Vector3(x, y, z), yaw); }
     }
 }
 #endif
