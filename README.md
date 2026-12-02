@@ -38,7 +38,7 @@ Read the notes left behind, collect the torn map pieces, solve the house's puzzl
 
 ## Play
 
-- **itch.io:** _link coming soon_
+- **itch.io:** - (https://ayushpankaj20-tech.itch.io/dark-myth-horror-house-game)
 - **Windows:** download the zip, unzip, run `DarkMyth_HorrorHouse.exe`.
 - **Web:** plays in the browser on itch.io (best in Chrome / Edge / Firefox on a desktop).
 
