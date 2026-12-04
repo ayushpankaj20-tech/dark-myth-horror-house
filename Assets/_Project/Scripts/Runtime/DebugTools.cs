@@ -266,6 +266,37 @@ namespace HH
         // --- itch.io media helpers
         public static void Clean(bool on) { HUD.Cinematic = on; }
         public static void ChaserPose(float x, float y, float z, float yaw) { Chaser.Instance?.MenuPose(new Vector3(x, y, z), yaw); }
+
+        // --- devlog helpers: place an enemy, show its raw T-pose (animator off, AI off)
+        static GameObject Enemy(string which) => which == "chaser" ? (Chaser.Instance ? Chaser.Instance.gameObject : null) : (Crawler.Instance ? Crawler.Instance.gameObject : null);
+        public static void Place(string which, float x, float y, float z, float yaw)
+        {
+            var go = Enemy(which); if (!go) return;
+            var ag = go.GetComponent<UnityEngine.AI.NavMeshAgent>();
+            if (ag && ag.enabled) ag.Warp(new Vector3(x, y, z)); else go.transform.position = new Vector3(x, y, z);
+            go.transform.rotation = Quaternion.Euler(0f, yaw, 0f);
+        }
+        public static void TPose(string which, bool on)
+        {
+            var go = Enemy(which); if (!go) return;
+            foreach (var mb in go.GetComponents<MonoBehaviour>()) if (mb is Chaser || mb is Crawler) mb.enabled = !on;
+            var ag = go.GetComponent<UnityEngine.AI.NavMeshAgent>(); if (ag && ag.enabled) ag.isStopped = on;
+            var a = go.GetComponentInChildren<Animator>(); if (!a) return;
+            if (!on) { a.enabled = true; return; }
+            a.Rebind(); a.Update(0f); a.enabled = false;
+            // arms straight out to the sides: the classic T-pose
+            void Aim(HumanBodyBones from, HumanBodyBones to, Vector3 dir)
+            {
+                var b = a.GetBoneTransform(from); var c = a.GetBoneTransform(to); if (!b || !c) return;
+                b.rotation = Quaternion.FromToRotation(c.position - b.position, dir) * b.rotation;
+            }
+            Vector3 right = go.transform.right;
+            Aim(HumanBodyBones.LeftUpperArm, HumanBodyBones.LeftLowerArm, -right); Aim(HumanBodyBones.LeftLowerArm, HumanBodyBones.LeftHand, -right);
+            Aim(HumanBodyBones.RightUpperArm, HumanBodyBones.RightLowerArm, right); Aim(HumanBodyBones.RightLowerArm, HumanBodyBones.RightHand, right);
+            Aim(HumanBodyBones.LeftUpperLeg, HumanBodyBones.LeftLowerLeg, Vector3.down); Aim(HumanBodyBones.LeftLowerLeg, HumanBodyBones.LeftFoot, Vector3.down);
+            Aim(HumanBodyBones.RightUpperLeg, HumanBodyBones.RightLowerLeg, Vector3.down); Aim(HumanBodyBones.RightLowerLeg, HumanBodyBones.RightFoot, Vector3.down);
+            Aim(HumanBodyBones.Hips, HumanBodyBones.Head, Vector3.up);
+        }
     }
 }
 #endif
